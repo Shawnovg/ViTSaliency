@@ -1,0 +1,15 @@
+.venv/
+.venv-test/
+__pycache__/
+*.pyc
+
+.hf-cache/
+.localappdata/
+
+models/
+
+*.safetensors
+*.bin
+
+Thumbs.db
+.DS_Store
